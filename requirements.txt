@@ -1,0 +1,4 @@
+twitchio==2.9.0
+aiohttp
+translate
+flask
